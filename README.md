@@ -123,3 +123,4 @@ Decapitator reports its latency to the host and modern DAWs compensate automatic
 Decapitator and Soundtoys are trademarks of Soundtoys, Inc. This page is an independent usage guide and is not affiliated with or endorsed by Soundtoys. Plugin formats, installer names, and preset behavior may change between releases; check the official Soundtoys documentation for your version.
 
 <!-- m:f968fb893b -->
+
